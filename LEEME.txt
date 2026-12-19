@@ -1,0 +1,2 @@
+KOMEKO POS 2.0
+Publicar los archivos de esta carpeta en un alojamiento web estático HTTPS (index.html en la raíz). Abrir la URL en Safari del iPad, Compartir > Añadir a pantalla de inicio. Abrir conectado la primera vez. Verificar funcionamiento sin conexión y hacer una venta de prueba antes del uso real. Los datos se guardan en el dispositivo; exportar respaldo JSON diariamente. Para migrar desde la versión anterior, exportar y restaurar el respaldo. Los precios de venta y stock inicial deben verificarse; costos pendientes. No es un sistema de facturación electrónica SUNAT.
